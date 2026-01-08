@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shieldify Security</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
+body{background:#0b0c10;color:#fff;line-height:1.6}
+.container{width:90%;max-width:1200px;margin:auto}
+section{padding:80px 0}
+h1,h2,h3{color:#00ffe0}
+p{color:#c5c6c7}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#00ffe0;
+    color:#0b0c10;
+    font-weight:700;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#0b0c10,#1f2833);
+}
+.hero-content{max-width:600px}
+.hero h1{font-size:3rem}
+.hero p{margin-top:15px}
+
+/* TRUST BAR */
+.trust{
+    background:#1f2833;
+    text-align:center;
+    padding:30px 0;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+/* CARDS */
+.card{
+    background:#1f2833;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,255,224,0.15);
+}
+
+/* PROCESS */
+.process-step{
+    display:flex;
+    gap:20px;
+}
+
+/* CTA */
+.cta{
+    background:#00ffe0;
+    color:#0b0c10;
+    text-align:center;
+    padding:60px 20px;
+}
+
+/* FORM */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+input,textarea{
+    padding:12px;
+    border-radius:8px;
+    border:none;
+}
+
+/* FOOTER */
+footer{
+    background:#1f2833;
+    text-align:center;
+    padding:30px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1️⃣ HERO -->
+<section class="hero">
+    <div class="container hero-content">
+        <h1>ENTERPRISE CYBERSECURITY SERVICE</h1>
+        <p>Short powerful description goes here.</p>
+        <a href="#contact" class="btn">Get Immediate Help</a>
+    </div>
+</section>
+
+<!-- 2️⃣ TRUST BAR -->
+<section class="trust">
+    <div class="container">
+        <p>Trusted by Businesses | Fast Response | Certified Experts</p>
+    </div>
+</section>
+
+<!-- 3️⃣ PROBLEM STATEMENT -->
+<section>
+    <div class="container">
+        <h2>The Cybersecurity Challenge</h2>
+        <p>Explain the problem your customers face.</p>
+    </div>
+</section>
+
+<!-- 4️⃣ SERVICES -->
+<section>
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="grid">
+            <div class="card"><h3>Service 1</h3><p>Description</p></div>
+            <div class="card"><h3>Service 2</h3><p>Description</p></div>
+            <div class="card"><h3>Service 3</h3><p>Description</p></div>
+            <div class="card"><h3>Service 4</h3><p>Description</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- 5️⃣ HOW IT WORKS -->
+<section>
+    <div class="container">
+        <h2>How We Work</h2>
+        <div class="grid">
+            <div class="card">Step 1</div>
+            <div class="card">Step 2</div>
+            <div class="card">Step 3</div>
+            <div class="card">Step 4</div>
+        </div>
+    </div>
+</section>
+
+<!-- 6️⃣ WHY US -->
+<section>
+    <div class="container">
+        <h2>Why Choose Us</h2>
+        <div class="grid">
+            <div class="card">Reason 1</div>
+            <div class="card">Reason 2</div>
+            <div class="card">Reason 3</div>
+        </div>
+    </div>
+</section>
+
+<!-- 7️⃣ INDUSTRIES -->
+<section>
+    <div class="container">
+        <h2>Industries We Serve</h2>
+        <div class="grid">
+            <div class="card">Finance</div>
+            <div class="card">Healthcare</div>
+            <div class="card">E-Commerce</div>
+            <div class="card">SMEs</div>
+        </div>
+    </div>
+</section>
+
+<!-- 8️⃣ TESTIMONIALS -->
+<section>
+    <div class="container">
+        <h2>Client Testimonials</h2>
+        <div class="grid">
+            <div class="card">Testimonial 1</div>
+            <div class="card">Testimonial 2</div>
+        </div>
+    </div>
+</section>
+
+<!-- 9️⃣ CTA -->
+<section class="cta">
+    <h2>Need Immediate Assistance?</h2>
+    <p>Call or contact us now</p>
+</section>
+
+<!-- 🔟 CONTACT -->
+<section id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form action="https://formspree.io/f/yourFormID" method="POST">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="5" placeholder="Message"></textarea>
+            <button class="btn">Submit</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Shieldify Security. All Rights Reserved.
+</footer>
+
+</body>
+</html>
